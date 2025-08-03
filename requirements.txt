@@ -1,0 +1,6 @@
+django
+djangorestframework
+environs
+pyyaml
+requests
+django-cors-headers
